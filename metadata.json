@@ -1,0 +1,10 @@
+{
+  "name": "Manish Paswan Fuel Manager",
+  "description": "Operations, inventory, shift handover, finance, staff payroll, and customer portal for Manish Paswan Petrol Pump.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

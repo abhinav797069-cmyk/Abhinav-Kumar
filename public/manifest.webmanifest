@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Manish Paswan Fuel Manager",
+  "short_name": "FuelManager",
+  "description": "Fuel sales, tank inventory, shift handover, staff payroll, and customer portal for Manish Paswan Petrol Pump.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#1D4ED8",
+  "background_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

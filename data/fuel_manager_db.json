@@ -1,0 +1,1089 @@
+{
+  "processedMutationIds": [
+    "mut-1797278147611-r6h3pj",
+    "mut-1797278150624-1zbsf1"
+  ],
+  "settings": {
+    "appName": "Manish Paswan Fuel Manager",
+    "businessName": "Manish Paswan Petrol Pump",
+    "dealerAuthorizationNote": "IndianOil-Authorized Fuel Station · Independent Operations App",
+    "address": "DEMO DATA · Configure Station Address in Settings",
+    "contactNumber": "DEMO DATA · Configure Phone in Settings",
+    "gstNumber": "DEMO DATA · Configure GSTIN in Settings",
+    "mapsQuery": "Manish Paswan Petrol Pump",
+    "managerName": "Manish Paswan",
+    "managerDesignation": "Station Manager",
+    "managerPhotoUrl": "/assets/aistudio/Screenshot_2026-12-15-01-00-44-04_f9ee0578fe1cc94de7482bd41accb329_2_c3371420.jpg",
+    "useManagerPhotoInIcon": true,
+    "managerExpenseApprovalLimit": 5000,
+    "otherConfiguredDailyCost": 450,
+    "autoLogoutMinutes": 30,
+    "autoBackupFrequency": "DAILY",
+    "isDemoData": true
+  },
+  "roles": [
+    {
+      "id": "OWNER",
+      "nameEn": "Owner",
+      "nameHi": "मालिक",
+      "descriptionEn": "Full authorized business access.",
+      "permissions": [
+        "VIEW_OWNER_DASHBOARD",
+        "VIEW_MANAGER_DASHBOARD",
+        "MANAGE_SALES",
+        "APPROVE_SALES",
+        "MANAGE_STOCK",
+        "CONFIGURE_TANKS",
+        "MANAGE_EMPLOYEES",
+        "MANAGE_ATTENDANCE",
+        "SELF_ATTENDANCE",
+        "MANAGE_SHIFTS",
+        "MANAGE_PAYMENTS",
+        "APPROVE_RECONCILIATION",
+        "SUBMIT_EXPENSE",
+        "APPROVE_EXPENSE_MANAGER",
+        "APPROVE_EXPENSE_OWNER",
+        "MANAGE_MACHINES",
+        "VIEW_PROFIT_LOSS",
+        "SUBMIT_DAILY_CLOSING",
+        "GENERATE_REPORTS",
+        "MANAGE_CUSTOMERS_INTERNAL",
+        "MANAGE_SETTINGS",
+        "MANAGE_MANAGER_PHOTO",
+        "MANAGE_BACKUPS",
+        "VIEW_AUDIT_LOGS"
+      ]
+    },
+    {
+      "id": "MANAGER",
+      "nameEn": "Manager",
+      "nameHi": "प्रबंधक",
+      "descriptionEn": "Daily operations, stock, shifts, and approvals.",
+      "permissions": [
+        "VIEW_MANAGER_DASHBOARD",
+        "MANAGE_SALES",
+        "APPROVE_SALES",
+        "MANAGE_STOCK",
+        "MANAGE_EMPLOYEES",
+        "MANAGE_ATTENDANCE",
+        "SELF_ATTENDANCE",
+        "MANAGE_SHIFTS",
+        "MANAGE_PAYMENTS",
+        "APPROVE_RECONCILIATION",
+        "SUBMIT_EXPENSE",
+        "APPROVE_EXPENSE_MANAGER",
+        "MANAGE_MACHINES",
+        "SUBMIT_DAILY_CLOSING",
+        "GENERATE_REPORTS",
+        "MANAGE_CUSTOMERS_INTERNAL"
+      ]
+    },
+    {
+      "id": "SUPERVISOR",
+      "nameEn": "Supervisor",
+      "nameHi": "सुपरवाइजर",
+      "descriptionEn": "Assigned shifts and operational records.",
+      "permissions": [
+        "MANAGE_SALES",
+        "MANAGE_STOCK",
+        "MANAGE_ATTENDANCE",
+        "SELF_ATTENDANCE",
+        "MANAGE_SHIFTS",
+        "MANAGE_PAYMENTS",
+        "SUBMIT_EXPENSE",
+        "MANAGE_MACHINES"
+      ]
+    },
+    {
+      "id": "OPERATOR",
+      "nameEn": "Fuel Pump Operator",
+      "nameHi": "पंप ऑपरेटर",
+      "descriptionEn": "Sales entry, meter readings, and attendance.",
+      "permissions": [
+        "MANAGE_SALES",
+        "MANAGE_PAYMENTS",
+        "SELF_ATTENDANCE"
+      ]
+    },
+    {
+      "id": "ACCOUNTANT",
+      "nameEn": "Accountant",
+      "nameHi": "लेखाकार",
+      "descriptionEn": "Authorized financial records and PDF reports.",
+      "permissions": [
+        "MANAGE_PAYMENTS",
+        "SUBMIT_EXPENSE",
+        "VIEW_PROFIT_LOSS",
+        "GENERATE_REPORTS",
+        "SELF_ATTENDANCE"
+      ]
+    },
+    {
+      "id": "OTHER_STAFF",
+      "nameEn": "Other Staff",
+      "nameHi": "अन्य स्टाफ",
+      "descriptionEn": "Self-attendance and profile.",
+      "permissions": [
+        "SELF_ATTENDANCE"
+      ]
+    },
+    {
+      "id": "CUSTOMER",
+      "nameEn": "Customer",
+      "nameHi": "ग्राहक",
+      "descriptionEn": "Digital receipts, complaints, feedback.",
+      "permissions": [
+        "CUSTOMER_PORTAL"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-owner",
+      "name": "Rajesh Paswan (Owner)",
+      "mobile": "9000000001",
+      "role": "OWNER",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-owner",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-manager",
+      "name": "Manish Paswan",
+      "mobile": "9000000002",
+      "role": "MANAGER",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-manager",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-supervisor",
+      "name": "Amit Kumar",
+      "mobile": "9000000003",
+      "role": "SUPERVISOR",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-sup",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-operator",
+      "name": "Suresh Yadav",
+      "mobile": "9000000004",
+      "role": "OPERATOR",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-op1",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-accountant",
+      "name": "Priya Verma",
+      "mobile": "9000000005",
+      "role": "ACCOUNTANT",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-acc",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-staff",
+      "name": "Ramesh Prasad",
+      "mobile": "9000000006",
+      "role": "OTHER_STAFF",
+      "passwordHash": "175a88d1a65a88d281d542aab8abdcea:a1c37d6020145c140cad4614d42b4d8efcf5be9327f463caa308ff4e006d921b4e22d8d793b847eb5d2b17450839d3117668c00a875550efb6fd42ecfe3eab81",
+      "pinHash": "8d5687b0658d15630d756bf79ee7ecba:2be98910f0d0e2cbf7ad509ddbe07cf781a126c472d25a59f96079580ef7a5f953b4521b6558640fbc06b7de196ea167994fbafd1278b9570a7cf54f12c0b950",
+      "active": true,
+      "employeeId": "emp-staff",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "usr-customer",
+      "name": "Vikas Singh",
+      "mobile": "9000000007",
+      "role": "CUSTOMER",
+      "active": true,
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp-manager",
+      "employeeCode": "MP-001",
+      "name": "Manish Paswan",
+      "mobile": "9000000002",
+      "address": "DEMO DATA · Local Residence",
+      "designation": "Station Manager",
+      "role": "MANAGER",
+      "joiningDate": "2024-01-15",
+      "payType": "MONTHLY",
+      "monthlySalary": 32000,
+      "dailyWage": 0,
+      "dutyShift": "MORNING",
+      "emergencyContact": "9000000001",
+      "photoUrl": "/assets/aistudio/Screenshot_2026-12-15-01-00-44-04_f9ee0578fe1cc94de7482bd41accb329_2_c3371420.jpg",
+      "active": true,
+      "advanceBalance": 0,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "emp-sup",
+      "employeeCode": "MP-002",
+      "name": "Amit Kumar",
+      "mobile": "9000000003",
+      "address": "DEMO DATA · Local Residence",
+      "designation": "Shift Supervisor",
+      "role": "SUPERVISOR",
+      "joiningDate": "2024-03-01",
+      "payType": "MONTHLY",
+      "monthlySalary": 20000,
+      "dailyWage": 0,
+      "dutyShift": "EVENING",
+      "emergencyContact": "9000000099",
+      "active": true,
+      "advanceBalance": 1500,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "emp-op1",
+      "employeeCode": "MP-003",
+      "name": "Suresh Yadav",
+      "mobile": "9000000004",
+      "address": "DEMO DATA · Local Residence",
+      "designation": "Fuel Pump Operator",
+      "role": "OPERATOR",
+      "joiningDate": "2024-05-10",
+      "payType": "DAILY",
+      "monthlySalary": 0,
+      "dailyWage": 550,
+      "dutyShift": "MORNING",
+      "emergencyContact": "9000000088",
+      "active": true,
+      "advanceBalance": 500,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "emp-acc",
+      "employeeCode": "MP-004",
+      "name": "Priya Verma",
+      "mobile": "9000000005",
+      "address": "DEMO DATA · Local Residence",
+      "designation": "Station Accountant",
+      "role": "ACCOUNTANT",
+      "joiningDate": "2024-02-12",
+      "payType": "MONTHLY",
+      "monthlySalary": 22000,
+      "dailyWage": 0,
+      "dutyShift": "MORNING",
+      "emergencyContact": "9000000077",
+      "active": true,
+      "advanceBalance": 0,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "emp-staff",
+      "employeeCode": "MP-005",
+      "name": "Ramesh Prasad",
+      "mobile": "9000000006",
+      "address": "DEMO DATA · Local Residence",
+      "designation": "Forecourt Attendant",
+      "role": "OTHER_STAFF",
+      "joiningDate": "2024-07-01",
+      "payType": "DAILY",
+      "monthlySalary": 0,
+      "dailyWage": 480,
+      "dutyShift": "NIGHT",
+      "emergencyContact": "9000000066",
+      "active": true,
+      "advanceBalance": 0,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "employeeId": "emp-manager",
+      "employeeName": "Manish Paswan",
+      "date": "2026-12-14",
+      "shift": "MORNING",
+      "checkInTime": "06:02",
+      "status": "PRESENT",
+      "markedBy": "Manish Paswan",
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "att-2",
+      "employeeId": "emp-op1",
+      "employeeName": "Suresh Yadav",
+      "date": "2026-12-14",
+      "shift": "MORNING",
+      "checkInTime": "05:58",
+      "status": "PRESENT",
+      "markedBy": "Suresh Yadav",
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "att-3",
+      "employeeId": "emp-sup",
+      "employeeName": "Amit Kumar",
+      "date": "2026-12-14",
+      "shift": "EVENING",
+      "checkInTime": "13:55",
+      "status": "PRESENT",
+      "markedBy": "Manish Paswan",
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "lv-1",
+      "employeeId": "emp-staff",
+      "employeeName": "Ramesh Prasad",
+      "fromDate": "2026-12-13",
+      "toDate": "2026-12-13",
+      "reason": "DEMO DATA · Family medical visit",
+      "status": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "createdAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "salaries": [
+    {
+      "id": "sal-1",
+      "employeeId": "emp-manager",
+      "employeeName": "Manish Paswan",
+      "month": "2026-12",
+      "daysWorked": 28,
+      "grossPay": 29866.67,
+      "advanceDeducted": 0,
+      "netPayable": 29866.67,
+      "paidAmount": 29866.67,
+      "pendingAmount": 0,
+      "paidAt": "2026-12-13",
+      "paymentMethod": "UPI",
+      "note": "DEMO DATA · Settled"
+    },
+    {
+      "id": "sal-2",
+      "employeeId": "emp-op1",
+      "employeeName": "Suresh Yadav",
+      "month": "2026-12",
+      "daysWorked": 24,
+      "grossPay": 13200,
+      "advanceDeducted": 500,
+      "netPayable": 12700,
+      "paidAmount": 8000,
+      "pendingAmount": 4700,
+      "note": "DEMO DATA · Partial payout"
+    }
+  ],
+  "shifts": [
+    {
+      "code": "MORNING",
+      "nameEn": "Morning Shift",
+      "nameHi": "सुबह की शिफ्ट",
+      "startTime": "06:00",
+      "endTime": "14:00",
+      "crossesMidnight": false
+    },
+    {
+      "code": "EVENING",
+      "nameEn": "Evening Shift",
+      "nameHi": "शाम की शिफ्ट",
+      "startTime": "14:00",
+      "endTime": "22:00",
+      "crossesMidnight": false
+    },
+    {
+      "code": "NIGHT",
+      "nameEn": "Night Shift",
+      "nameHi": "रात्रि शिफ्ट",
+      "startTime": "22:00",
+      "endTime": "06:00",
+      "crossesMidnight": true
+    }
+  ],
+  "shiftHandovers": [
+    {
+      "id": "sh-1",
+      "shiftDate": "2026-12-13",
+      "shift": "NIGHT",
+      "outgoingSupervisor": "Ramesh Prasad",
+      "incomingSupervisor": "Manish Paswan",
+      "totalSalesAmount": 46840,
+      "cashCollected": 18400,
+      "upiCollected": 21440,
+      "cardCollected": 7000,
+      "petrolClosingStock": 6420,
+      "dieselClosingStock": 8910,
+      "powerClosingStock": 1940,
+      "staffOnDuty": [
+        "Ramesh Prasad",
+        "Amit Kumar"
+      ],
+      "pendingIssues": "DEMO DATA · Nozzle N3 printer roll replaced.",
+      "confirmedBy": "Manish Paswan",
+      "status": "APPROVED",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "syncState": "SYNCED"
+    }
+  ],
+  "fuelTypes": [
+    {
+      "code": "PETROL",
+      "nameEn": "Petrol",
+      "nameHi": "पेट्रोल",
+      "sellingPricePerLitre": 96.72,
+      "purchaseCostPerLitre": 91.85,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "code": "DIESEL",
+      "nameEn": "Diesel",
+      "nameHi": "डीजल",
+      "sellingPricePerLitre": 89.62,
+      "purchaseCostPerLitre": 85.1,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "code": "POWER_PETROL",
+      "nameEn": "Power Petrol",
+      "nameHi": "पावर पेट्रोल",
+      "sellingPricePerLitre": 104.2,
+      "purchaseCostPerLitre": 98.4,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "sale-1f0ed5de",
+      "clientMutationId": "mut-1797278150624-1zbsf1",
+      "timestamp": "2026-12-14T19:55:50.624Z",
+      "businessDate": "2026-12-14",
+      "fuelType": "PETROL",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "openingMeter": 42015,
+      "closingMeter": 42065,
+      "quantityLitres": 50,
+      "pricePerLitre": 96.72,
+      "totalAmount": 4836,
+      "paymentMethod": "UPI",
+      "operatorId": "emp-owner",
+      "operatorName": "Rajesh Paswan (Owner)",
+      "shift": "EVENING",
+      "approvalStatus": "PENDING",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:50.729Z"
+    },
+    {
+      "id": "sale-d78e4de7",
+      "clientMutationId": "mut-1797278147611-r6h3pj",
+      "timestamp": "2026-12-14T19:55:47.611Z",
+      "businessDate": "2026-12-14",
+      "fuelType": "PETROL",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "openingMeter": 41890,
+      "closingMeter": 42015,
+      "quantityLitres": 125,
+      "pricePerLitre": 96.72,
+      "totalAmount": 12090,
+      "paymentMethod": "UPI",
+      "operatorId": "emp-owner",
+      "operatorName": "Rajesh Paswan (Owner)",
+      "shift": "EVENING",
+      "approvalStatus": "PENDING",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:47.619Z"
+    },
+    {
+      "id": "sale-1",
+      "clientMutationId": "seed-sale-1",
+      "timestamp": "2026-12-14T08:15:00.000Z",
+      "businessDate": "2026-12-14",
+      "fuelType": "PETROL",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "openingMeter": 41250,
+      "closingMeter": 41890,
+      "quantityLitres": 640,
+      "pricePerLitre": 96.72,
+      "totalAmount": 61900.8,
+      "paymentMethod": "UPI",
+      "operatorId": "emp-op1",
+      "operatorName": "Suresh Yadav",
+      "shift": "MORNING",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "sale-2",
+      "clientMutationId": "seed-sale-2",
+      "timestamp": "2026-12-14T10:30:00.000Z",
+      "businessDate": "2026-12-14",
+      "fuelType": "DIESEL",
+      "nozzleId": "noz-2",
+      "nozzleLabel": "M1-N2 (Diesel)",
+      "openingMeter": 68110,
+      "closingMeter": 68960,
+      "quantityLitres": 850,
+      "pricePerLitre": 89.62,
+      "totalAmount": 76177,
+      "paymentMethod": "CASH",
+      "operatorId": "emp-op1",
+      "operatorName": "Suresh Yadav",
+      "shift": "MORNING",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "sale-3",
+      "clientMutationId": "seed-sale-3",
+      "timestamp": "2026-12-14T12:10:00.000Z",
+      "businessDate": "2026-12-14",
+      "fuelType": "POWER_PETROL",
+      "nozzleId": "noz-3",
+      "nozzleLabel": "M2-N1 (Power)",
+      "openingMeter": 15220,
+      "closingMeter": 15410,
+      "quantityLitres": 190,
+      "pricePerLitre": 104.2,
+      "totalAmount": 19798,
+      "paymentMethod": "DEBIT_CARD",
+      "operatorId": "emp-op1",
+      "operatorName": "Suresh Yadav",
+      "shift": "MORNING",
+      "approvalStatus": "PENDING",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "sale-4",
+      "clientMutationId": "seed-sale-4",
+      "timestamp": "2026-12-13T18:45:00.000Z",
+      "businessDate": "2026-12-13",
+      "fuelType": "PETROL",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "openingMeter": 40520,
+      "closingMeter": 41250,
+      "quantityLitres": 730,
+      "pricePerLitre": 96.72,
+      "totalAmount": 70605.6,
+      "paymentMethod": "CREDIT_CARD",
+      "operatorId": "emp-op1",
+      "operatorName": "Suresh Yadav",
+      "shift": "EVENING",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "sale-5",
+      "clientMutationId": "seed-sale-5",
+      "timestamp": "2026-12-12T16:20:00.000Z",
+      "businessDate": "2026-12-12",
+      "fuelType": "DIESEL",
+      "nozzleId": "noz-2",
+      "nozzleLabel": "M1-N2 (Diesel)",
+      "openingMeter": 67200,
+      "closingMeter": 68110,
+      "quantityLitres": 910,
+      "pricePerLitre": 89.62,
+      "totalAmount": 81554.2,
+      "paymentMethod": "CASH",
+      "operatorId": "emp-op1",
+      "operatorName": "Suresh Yadav",
+      "shift": "EVENING",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "editHistory": [],
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "meterReadings": [
+    {
+      "id": "mr-c82b1a9b",
+      "timestamp": "2026-12-14T19:55:50.624Z",
+      "shift": "EVENING",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "fuelType": "PETROL",
+      "openingReading": 42015,
+      "closingReading": 42065,
+      "recordedBy": "Rajesh Paswan (Owner)",
+      "syncState": "SYNCED"
+    },
+    {
+      "id": "mr-fd15c7c8",
+      "timestamp": "2026-12-14T19:55:47.611Z",
+      "shift": "EVENING",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "fuelType": "PETROL",
+      "openingReading": 41890,
+      "closingReading": 42015,
+      "recordedBy": "Rajesh Paswan (Owner)",
+      "syncState": "SYNCED"
+    },
+    {
+      "id": "mr-1",
+      "timestamp": "2026-12-14T08:15:00.000Z",
+      "shift": "MORNING",
+      "nozzleId": "noz-1",
+      "nozzleLabel": "M1-N1 (Petrol)",
+      "fuelType": "PETROL",
+      "openingReading": 41250,
+      "closingReading": 41890,
+      "recordedBy": "Suresh Yadav",
+      "syncState": "SYNCED"
+    }
+  ],
+  "tanks": [
+    {
+      "id": "tank-petrol",
+      "name": "Tank 1 · Petrol (DEMO)",
+      "fuelType": "PETROL",
+      "capacityLitres": 0,
+      "lowStockThresholdLitres": 2500,
+      "openingStockLitres": 6420,
+      "estimatedStockLitres": 5780,
+      "physicalMeasuredLitres": 5762,
+      "physicalMeasuredAt": "2026-12-14T06:30:00.000Z",
+      "physicalMeasuredBy": "Manish Paswan",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "tank-diesel",
+      "name": "Tank 2 · Diesel (DEMO)",
+      "fuelType": "DIESEL",
+      "capacityLitres": 0,
+      "lowStockThresholdLitres": 3000,
+      "openingStockLitres": 8910,
+      "estimatedStockLitres": 8060,
+      "physicalMeasuredLitres": 8045,
+      "physicalMeasuredAt": "2026-12-14T06:30:00.000Z",
+      "physicalMeasuredBy": "Manish Paswan",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "tank-power",
+      "name": "Tank 3 · Power Petrol (DEMO)",
+      "fuelType": "POWER_PETROL",
+      "capacityLitres": 0,
+      "lowStockThresholdLitres": 2000,
+      "openingStockLitres": 1940,
+      "estimatedStockLitres": 1750,
+      "physicalMeasuredLitres": null,
+      "physicalMeasuredAt": null,
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "stockTransactions": [
+    {
+      "id": "st-1",
+      "timestamp": "2026-12-14T08:15:00.000Z",
+      "tankId": "tank-petrol",
+      "fuelType": "PETROL",
+      "type": "SALES_DEDUCTION",
+      "litresDelta": -640,
+      "balanceAfterLitres": 5780,
+      "referenceId": "sale-1",
+      "note": "Morning shift approved sales deduction",
+      "recordedBy": "Manish Paswan",
+      "syncState": "SYNCED"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "del-1",
+      "timestamp": "2026-12-13T11:00:00.000Z",
+      "tankId": "tank-diesel",
+      "fuelType": "DIESEL",
+      "invoiceNumber": "DEMO-INV-4092",
+      "supplierName": "IndianOil Depot (DEMO)",
+      "quantityLitres": 6000,
+      "purchaseRatePerLitre": 85.1,
+      "totalCost": 510600,
+      "recordedBy": "Manish Paswan",
+      "syncState": "SYNCED"
+    }
+  ],
+  "machines": [
+    {
+      "id": "mac-1",
+      "code": "DU-01",
+      "name": "Dispenser Unit 01 (Dual)",
+      "status": "ACTIVE",
+      "lastMaintenanceDate": "2026-12-12",
+      "nextMaintenanceDue": "2027-01-11",
+      "maintenanceNotes": "Calibration seal verified (DEMO)",
+      "repairExpenseTotal": 0
+    },
+    {
+      "id": "mac-2",
+      "code": "DU-02",
+      "name": "Dispenser Unit 02 (High Flow)",
+      "status": "UNDER_MAINTENANCE",
+      "lastMaintenanceDate": "2026-12-13",
+      "nextMaintenanceDue": "2026-12-14",
+      "maintenanceNotes": "Nozzle valve filter inspection scheduled (DEMO)",
+      "repairExpenseTotal": 1450
+    }
+  ],
+  "nozzles": [
+    {
+      "id": "noz-1",
+      "machineId": "mac-1",
+      "nozzleNumber": "M1-N1",
+      "fuelType": "PETROL",
+      "currentMeterReading": 42065,
+      "active": true
+    },
+    {
+      "id": "noz-2",
+      "machineId": "mac-1",
+      "nozzleNumber": "M1-N2",
+      "fuelType": "DIESEL",
+      "currentMeterReading": 68960,
+      "active": true
+    },
+    {
+      "id": "noz-3",
+      "machineId": "mac-2",
+      "nozzleNumber": "M2-N1",
+      "fuelType": "POWER_PETROL",
+      "currentMeterReading": 15410,
+      "active": true
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "clientMutationId": "seed-exp-1",
+      "date": "2026-12-14",
+      "category": "CLEANING",
+      "amount": 650,
+      "description": "DEMO DATA · Forecourt cleaning supplies",
+      "paymentMethod": "CASH",
+      "submittedBy": "Amit Kumar",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "approvalLevelRequired": "MANAGER",
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "exp-2",
+      "clientMutationId": "seed-exp-2",
+      "date": "2026-12-14",
+      "category": "MACHINE_REPAIR",
+      "amount": 6200,
+      "description": "DEMO DATA · DU-02 solenoid valve replacement",
+      "paymentMethod": "UPI",
+      "submittedBy": "Manish Paswan",
+      "approvalStatus": "PENDING",
+      "approvalLevelRequired": "OWNER",
+      "syncState": "SYNCED",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "reconciliations": [
+    {
+      "id": "rec-1",
+      "date": "2026-12-13",
+      "shift": "ALL_DAY",
+      "expectedCash": 42800,
+      "actualCash": 42750,
+      "variance": -50,
+      "upiTotal": 38200,
+      "debitCardTotal": 12400,
+      "creditCardTotal": 9600,
+      "submittedBy": "Suresh Yadav",
+      "approvalStatus": "APPROVED",
+      "approvedBy": "Manish Paswan",
+      "note": "DEMO DATA · ₹50 minor coin variance noted",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "syncState": "SYNCED"
+    }
+  ],
+  "customers": [
+    {
+      "id": "usr-customer",
+      "name": "Vikas Singh",
+      "mobile": "9000000007",
+      "vehicleNumber": "BR-01-DEMO-1122",
+      "registeredAt": "2026-12-12"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "rcpt-1",
+      "receiptNumber": "MP-2026-1001",
+      "customerId": "usr-customer",
+      "customerMobile": "9000000007",
+      "vehicleNumber": "BR-01-DEMO-1122",
+      "timestamp": "2026-12-14T09:15:00.000Z",
+      "fuelType": "PETROL",
+      "quantityLitres": 15.5,
+      "pricePerLitre": 96.72,
+      "totalAmount": 1499.16,
+      "paymentMethod": "UPI",
+      "nozzleLabel": "M1-N1 (Petrol)"
+    },
+    {
+      "id": "rcpt-2",
+      "receiptNumber": "MP-2026-0988",
+      "customerId": "usr-customer",
+      "customerMobile": "9000000007",
+      "vehicleNumber": "BR-01-DEMO-1122",
+      "timestamp": "2026-12-13T19:05:00.000Z",
+      "fuelType": "POWER_PETROL",
+      "quantityLitres": 10,
+      "pricePerLitre": 104.2,
+      "totalAmount": 1042,
+      "paymentMethod": "DEBIT_CARD",
+      "nozzleLabel": "M2-N1 (Power)"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "cmp-1",
+      "ticketNumber": "TKT-104",
+      "customerId": "usr-customer",
+      "customerName": "Vikas Singh",
+      "customerMobile": "9000000007",
+      "subject": "DEMO DATA · Air pump gauge check",
+      "description": "Tyre inflation digital meter was resetting slowly near Bay 2.",
+      "status": "IN_PROGRESS",
+      "resolutionNote": "Technician checking air compressor pressure valve.",
+      "createdAt": "2026-12-13",
+      "updatedAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "fb-1",
+      "customerId": "usr-customer",
+      "customerName": "Vikas Singh",
+      "rating": 5,
+      "comment": "DEMO DATA · Fast UPI billing and polite staff.",
+      "createdAt": "2026-12-13"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-6b957858",
+      "type": "PENDING_SALE",
+      "titleEn": "New Sale Entry (50.0 L PETROL)",
+      "titleHi": "नई बिक्री प्रविष्टि (50.0 ली)",
+      "messageEn": "Rajesh Paswan (Owner) logged ₹4836.00 for Manager approval.",
+      "messageHi": "Rajesh Paswan (Owner) ने ₹4836.00 की प्रविष्टि दर्ज की।",
+      "severity": "INFO",
+      "targetRoles": [
+        "OWNER",
+        "MANAGER"
+      ],
+      "read": false,
+      "createdAt": "2026-12-14T19:55:50.729Z"
+    },
+    {
+      "id": "notif-a40f22e2",
+      "type": "PENDING_SALE",
+      "titleEn": "New Sale Entry (125.0 L PETROL)",
+      "titleHi": "नई बिक्री प्रविष्टि (125.0 ली)",
+      "messageEn": "Rajesh Paswan (Owner) logged ₹12090.00 for Manager approval.",
+      "messageHi": "Rajesh Paswan (Owner) ने ₹12090.00 की प्रविष्टि दर्ज की।",
+      "severity": "INFO",
+      "targetRoles": [
+        "OWNER",
+        "MANAGER"
+      ],
+      "read": false,
+      "createdAt": "2026-12-14T19:55:47.619Z"
+    },
+    {
+      "id": "notif-1",
+      "type": "LOW_STOCK",
+      "titleEn": "Low Stock Alert: Power Petrol",
+      "titleHi": "कम स्टॉक चेतावनी: पावर पेट्रोल",
+      "messageEn": "Tank 3 Power Petrol estimated stock (1,750 L) is below threshold (2,000 L).",
+      "messageHi": "टैंक 3 पावर पेट्रोल स्टॉक (1,750 ली) न्यूनतम सीमा (2,000 ली) से कम है।",
+      "severity": "CRITICAL",
+      "targetRoles": [
+        "OWNER",
+        "MANAGER",
+        "SUPERVISOR"
+      ],
+      "read": false,
+      "createdAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "notif-2",
+      "type": "PENDING_EXPENSE",
+      "titleEn": "Owner Approval Required: ₹6,200 Repair",
+      "titleHi": "मालिक की स्वीकृति आवश्यक: ₹6,200 मरम्मत",
+      "messageEn": "DU-02 solenoid valve repair exceeds Manager limit (₹5,000).",
+      "messageHi": "DU-02 वाल्व मरम्मत प्रबंधक सीमा (₹5,000) से अधिक है।",
+      "severity": "WARNING",
+      "targetRoles": [
+        "OWNER"
+      ],
+      "read": false,
+      "createdAt": "2026-12-14T19:55:03.651Z"
+    },
+    {
+      "id": "notif-3",
+      "type": "PENDING_SALE",
+      "titleEn": "Pending Sale Verification (190 L Power Petrol)",
+      "titleHi": "बिक्री सत्यापन लंबित (190 ली पावर पेट्रोल)",
+      "messageEn": "Morning shift entry from Suresh Yadav awaits Manager approval.",
+      "messageHi": "सुरेश यादव की सुबह की शिफ्ट प्रविष्टि प्रबंधक अनुमोदन की प्रतीक्षा में है।",
+      "severity": "INFO",
+      "targetRoles": [
+        "OWNER",
+        "MANAGER"
+      ],
+      "read": false,
+      "createdAt": "2026-12-14T19:55:03.651Z"
+    }
+  ],
+  "dailyClosings": [
+    {
+      "id": "dc-1",
+      "date": "2026-12-13",
+      "petrolSalesLitres": 730,
+      "petrolSalesAmount": 70605.6,
+      "dieselSalesLitres": 0,
+      "dieselSalesAmount": 0,
+      "powerSalesLitres": 0,
+      "powerSalesAmount": 0,
+      "totalLitresSold": 730,
+      "cashCollection": 0,
+      "upiCollection": 0,
+      "debitCardCollection": 0,
+      "creditCardCollection": 70605.6,
+      "totalExpenses": 0,
+      "openingStockTotal": 17270,
+      "deliveriesTotal": 6000,
+      "closingEstimatedStockTotal": 16540,
+      "physicalStockSummary": "Petrol: 6,420 L · Diesel: 8,910 L",
+      "attendancePresentCount": 4,
+      "shiftSummary": "Morning, Evening, and Night shifts closed smoothly.",
+      "pendingIssues": "DU-02 scheduled for inspection.",
+      "submittedByManager": "Manish Paswan",
+      "submittedAt": "2026-12-14T19:55:03.651Z",
+      "status": "ACKNOWLEDGED",
+      "ownerAcknowledgedBy": "Rajesh Paswan (Owner)"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-f5448937",
+      "timestamp": "2026-12-14T20:10:20.420Z",
+      "actorId": "usr-owner",
+      "actorName": "Rajesh Paswan (Owner)",
+      "actorRole": "OWNER",
+      "action": "AI_ASSISTANT_QUERY",
+      "entityType": "AI",
+      "entityId": "usr-owner",
+      "details": "Summarize today's sales, payment mix & closing status"
+    },
+    {
+      "id": "aud-5d9f2bee",
+      "timestamp": "2026-12-14T20:09:20.508Z",
+      "actorId": "usr-owner",
+      "actorName": "Rajesh Paswan (Owner)",
+      "actorRole": "OWNER",
+      "action": "AI_ASSISTANT_QUERY",
+      "entityType": "AI",
+      "entityId": "usr-owner",
+      "details": "Summarize today sales"
+    },
+    {
+      "id": "aud-acb20d61",
+      "timestamp": "2026-12-14T20:08:47.866Z",
+      "actorId": "usr-owner",
+      "actorName": "Rajesh Paswan (Owner)",
+      "actorRole": "OWNER",
+      "action": "AI_SCAN_RECEIPT",
+      "entityType": "EXPENSE",
+      "entityId": "usr-owner",
+      "details": "Extracted category=OTHER"
+    },
+    {
+      "id": "aud-f64c046f",
+      "timestamp": "2026-12-14T19:55:50.729Z",
+      "actorId": "usr-owner",
+      "actorName": "Rajesh Paswan (Owner)",
+      "actorRole": "OWNER",
+      "action": "CREATE_SALE",
+      "entityType": "FUEL_SALE",
+      "entityId": "sale-1f0ed5de",
+      "details": "Logged 50 L (4836)"
+    },
+    {
+      "id": "aud-69297ad3",
+      "timestamp": "2026-12-14T19:55:47.622Z",
+      "actorId": "usr-owner",
+      "actorName": "Rajesh Paswan (Owner)",
+      "actorRole": "OWNER",
+      "action": "CREATE_SALE",
+      "entityType": "FUEL_SALE",
+      "entityId": "sale-d78e4de7",
+      "details": "Logged 125 L (12090)"
+    },
+    {
+      "id": "aud-1",
+      "timestamp": "2026-12-14T19:55:03.651Z",
+      "actorId": "usr-manager",
+      "actorName": "Manish Paswan",
+      "actorRole": "MANAGER",
+      "action": "APPROVE_SALE",
+      "entityType": "FUEL_SALE",
+      "entityId": "sale-1",
+      "details": "Approved M1-N1 Petrol sale of 640.00 L (₹61,900.80)"
+    }
+  ],
+  "backups": [
+    {
+      "id": "bkp-1",
+      "createdAt": "2026-12-14T19:55:03.651Z",
+      "type": "DAILY_AUTO",
+      "createdBy": "Automated Scheduler",
+      "recordCount": 24,
+      "sizeBytes": 18432,
+      "status": "COMPLETED"
+    }
+  ]
+}
